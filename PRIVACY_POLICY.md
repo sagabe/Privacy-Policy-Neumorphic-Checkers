@@ -50,7 +50,7 @@ We may update this Privacy Policy from time to time. Updated versions will be pu
 
 ## 8. Contact Us
 
-For privacy questions or requests, contact: **sagabe.apps@example.com**  
+For privacy questions or requests, contact: **sagabesilas@gmail.com**  
 *(Replace this placeholder with your real contact email before publishing.)*
 
 ---
